@@ -46,9 +46,6 @@ Os notebooks foram desenvolvidos no Google Colab. As bibliotecas estão em `requ
 8. Caracterização dos grupos pelas médias das variáveis, ordenadas pela disparidade entre os grupos.
 9. Sobreposição da variável suplementar (população em favelas).
 
-## Como citar
-
-ANDRADE, J. N. **rmsp-habitacao-censo2022**: dados e código. [S. l.]: GitHub; Zenodo, [ano]. DOI: [inserir DOI do Zenodo]. Disponível em: https://github.com/julianevesa/rmsp-habitacao-censo2022.
 
 ## Licença
 
