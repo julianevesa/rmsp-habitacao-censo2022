@@ -57,3 +57,5 @@ Código sob licença MIT (ver `LICENSE`). Os dados são públicos e de autoria d
 ---
 
 **English summary.** Data and code for identifying housing precariousness typologies in the 39 municipalities of the São Paulo Metropolitan Region (Brazil), based on household characteristics from the 2022 Census (IBGE) and related to SDG target 11.1. Variables were selected through statistical screening and explicit conceptual criteria (see `docs/selecao_variaveis.md`), converted into rates, normalized (Min-Max) and clustered with K-Means, with stability checks (multiple seeds and Ward's hierarchical clustering).
+
+
