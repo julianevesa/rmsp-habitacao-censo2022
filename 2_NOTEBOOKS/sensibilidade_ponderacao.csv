@@ -1,0 +1,4 @@
+﻿Cenário,ARI com a análise principal,Silhueta (no espaço do teste),Silhueta (no espaço principal),Municípios que mudaram de grupo,Contribuição Esgoto e banheiro (%),Contribuição Moradia (%),Contribuição Resíduos (%),Contribuição Água (%)
+Principal (Min-Max ponderado),1.0,0.292,0.292,nenhum,18.7,7.1,31.6,42.6
+Min-Max sem ponderação,1.0,0.329,0.292,nenhum,15.9,4.9,21.4,57.8
+Z-score ponderado,0.764,0.317,0.319,"Guararema, Mogi das Cruzes",18.8,5.9,29.8,45.5

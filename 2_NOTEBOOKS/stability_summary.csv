@@ -1,5 +1,5 @@
 Check,Value
-ARI seeds (mean),0.804
-ARI seeds (min),0.764
-Silhouette (overall),0.329
+ARI seeds (mean),0.957
+ARI seeds (min),0.645
+Silhouette (overall),0.292
 ARI Ward vs K-Means,1.0
